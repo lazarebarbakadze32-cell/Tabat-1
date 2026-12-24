@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register or Log In | Story For Tabat</title>
+<meta name="description" content="Create a fan account or log in to Story For Tabat.">
+<meta name="keywords" content="Tabat, football, Iberia, young footballer, Georgia">
+<meta property="og:title" content="Register or Log In | Story For Tabat">
+<meta property="og:description" content="Create a fan account or log in to Story For Tabat.">
+<meta property="og:image" content="images/f.webp">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<div id="bar"></div>
+<nav><a class="logo" href="index.html">Story For Tabat</a><button id="menu" aria-expanded="false" aria-controls="links">Menu</button><div id="links"><a href="index.html">Home</a><a href="about.html">About</a><a href="journey.html">Journey</a><a href="training.html">Training</a><a href="matches.html">Match day</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a href="account.html" aria-current=page>Log in</a></div></nav>
+<main>
+<header class="hero "><span class="big" aria-hidden="true">14</span><div class="wrap split"><div><h1>Fan zone</h1><p>Create a fan account or log in to Story For Tabat.</p></div><img class="heroimg" src="images/f.webp" width="800" height="1200" alt="Fan zone photo"></div></header>
+<div class="marquee" aria-hidden="true"><p>Dream. Train. Play. Repeat. Dream. Train. Play. Repeat. Dream. Train. Play. Repeat. Dream. Train. Play. Repeat. Dream. Train. Play. Repeat. Dream. Train. Play. Repeat. Dream. Train. Play. Repeat. Dream. Train. Play. Repeat. </p></div>
+<section class="sec  reveal"><div class="wrap"><h2>Join the fans</h2><p>Demo account: it is saved only in this browser. Do not use a real password.</p><div class="forms"><form id="register"><h3>Register</h3><label for="r-name">Name</label><input id="r-name" name="r-name" type="text" required ><label for="r-email">Email</label><input id="r-email" name="r-email" type="email" required ><label for="r-pass">Password</label><input id="r-pass" name="r-pass" type="password" required minlength=6><button class="btn">Create account</button><p class="msg" role="status"></p></form><form id="login"><h3>Log in</h3><label for="l-email">Email</label><input id="l-email" name="l-email" type="email" required ><label for="l-pass">Password</label><input id="l-pass" name="l-pass" type="password" required ><button class="btn">Log in</button><p class="msg" role="status"></p><button type="button" class="btn ghost" id="logout" hidden>Log out</button></form></div></div></section>
+</main>
+<footer><p class="logo">Story For Tabat</p><p><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a> <a href="https://www.netlify.com/" target="_blank" rel="noopener">Netlify</a> <a href="contact.html">Contact</a></p><button id="top" class="btn ghost">Back to top</button></footer>
+</body>
+</html>
